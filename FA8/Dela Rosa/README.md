@@ -1,4 +1,4 @@
-# Project 
+## Project Description
 
 This project explores customer groups in the UCI Wholesale Customers dataset using R. It compares hierarchical clustering, K-means clustering, and model-based clustering to identify different spending patterns among wholesale customers.
 
